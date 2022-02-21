@@ -1,1 +1,1 @@
-![GEOCITIES](https://web.archive.org/web/20091027123226/http://www.geocities.com/sunsetstrip/garage/7327/Geocitiesbanner.gif)
+©️ Yahoo! 1995-2009
